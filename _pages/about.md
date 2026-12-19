@@ -44,7 +44,7 @@ If you are interested in my research and want to make friends with me, feel free
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/verispace.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/verispace.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models
