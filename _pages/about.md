@@ -17,11 +17,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-<!--I'm a first-year PhD in [Institute of Automation, Chinese Academy of Sciences](https://ia.cas.cn/)).  -->
+I'm a first-year PhD in [Institute of Automation, Chinese Academy of Sciences (CASIA)](https://ia.cas.cn/)), advised by [Prof. Jing Liu](https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129861.html) and [Longteng Guo](https://people.ucas.ac.cn/~ltguo).
 I have graduated with a master's degree from [National Key Laboratory of Autonomous Intelligent Unmanned](https://csicdgz.bit.edu.cn/), [Beijing Institute of Technology](https://www.bit.edu.cn/), advised by [Prof. Ma Hongbin](http://www.we-learn.net.cn/mathmhb/).
 Before this, I received my Bachelor’s degree, majoring in Automation, from China University of Geosciences (Wuhan) in June 2022, under the supervision of [Prof. Li Danyun](https://grzy.cug.edu.cn/lidanyun/). 
 
-My research focuses on 3D Computer Vision, Embodied AI, and Robotics. Currently, I specialize in Point Cloud Registration, Visual-Language-Action Model.  
+My research focuses onEmbodied AI, LLM, Robotics and 3D Computer Vision. Currently, I specialize in Visual-Language-Action Model, VLM for Embodied Brain.  
 My hobbies include basketball, Valorant, and painting. I am a fan of professional players Clearlove Ming Kai and Kyrie Irving.
 If you are interested in my research and want to make friends with me, feel free to contact me at <zhaoguiyu2025@ia.ac.cn>.
 
@@ -30,6 +30,7 @@ If you are interested in my research and want to make friends with me, feel free
 
 
 # 🔥 News
+- *2026-12*: Our VeriSpace is accepted by AAAI 2027! (my first embodied AI paper)! 🎉🎉🎉
 - *2025-05*: I won the [Xu Teli Scholarship](https://xtlfund.bit.edu.cn/) (highest scholarship in BIT, Top 5)! 🎉🎉🎉
 - *2025-03*: Our Regor is accepted by CVPR 2025! Many thanks to Prof. Guo and Prof. Ao.🎉🎉🎉
 - *2024-11*: Our Cross-PCR is accepted by AAAI 2025! 🎉🎉🎉
@@ -42,6 +43,21 @@ If you are interested in my research and want to make friends with me, feel free
 - *2020-09*: I won the National Scholarship for undergraduate students! 🎉🎉🎉
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/verispace.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+"VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models
+
+**Guiyu Zhao**, Longteng Guo, Junyou Zhu, Jun Fu, Yanghong Mei, Bin Cao, Jie Jiang, Xingjian He, Jing Liu<sup>&dagger;</sup>
+
+<span style="color:red">**AAAI 2027 (CCF-A)**</span>
+
+[[Paper]](https://arxiv.org/abs/2606.10568), [[Code]](https://github.com/GuiyuZhao/VeriSpace)
+</div>
+</div>
+
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/Cross-PCR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
