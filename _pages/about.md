@@ -17,20 +17,20 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm a first-year PhD in [Institute of Automation, Chinese Academy of Sciences (CASIA)](https://ia.cas.cn/)), advised by [Prof. Jing Liu](https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129861.html) and [Longteng Guo](https://people.ucas.ac.cn/~ltguo).
+I'm a second-year PhD in [Institute of Automation, Chinese Academy of Sciences (CASIA)](https://ia.cas.cn/), advised by [Prof. Jing Liu](https://ia.cas.cn/rcdw/yjy/202404/t20240422_7129861.html) and [Prof. Longteng Guo](https://people.ucas.ac.cn/~ltguo).
 I have graduated with a master's degree from [National Key Laboratory of Autonomous Intelligent Unmanned](https://csicdgz.bit.edu.cn/), [Beijing Institute of Technology](https://www.bit.edu.cn/), advised by [Prof. Ma Hongbin](http://www.we-learn.net.cn/mathmhb/).
 Before this, I received my Bachelor’s degree, majoring in Automation, from China University of Geosciences (Wuhan) in June 2022, under the supervision of [Prof. Li Danyun](https://grzy.cug.edu.cn/lidanyun/). 
 
-My research focuses onEmbodied AI, LLM, Robotics and 3D Computer Vision. Currently, I specialize in Visual-Language-Action Model, VLM for Embodied Brain.  
+My research focuses on Embodied AI, LLM, and 3D Computer Vision. Currently, I specialize in Visual-Language-Action Model, VLM for Embodied Brain.  
 My hobbies include basketball, Valorant, and painting. I am a fan of professional players Clearlove Ming Kai and Kyrie Irving.
 If you are interested in my research and want to make friends with me, feel free to contact me at <zhaoguiyu2025@ia.ac.cn>.
 
 
-<a href='https://scholar.google.com/citations?user=PI1U14MAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
+<!-- <a href='https://scholar.google.com/citations?user=PI1U14MAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> -->
 
 
 # 🔥 News
-- *2026-12*: Our VeriSpace is accepted by AAAI 2027! (my first embodied AI paper)! 🎉🎉🎉
+- *2026-12*: Our VeriSpace is accepted by AAAI 2027 (my first embodied AI paper)! 🎉🎉🎉
 - *2025-05*: I won the [Xu Teli Scholarship](https://xtlfund.bit.edu.cn/) (highest scholarship in BIT, Top 5)! 🎉🎉🎉
 - *2025-03*: Our Regor is accepted by CVPR 2025! Many thanks to Prof. Guo and Prof. Ao.🎉🎉🎉
 - *2024-11*: Our Cross-PCR is accepted by AAAI 2025! 🎉🎉🎉
@@ -47,7 +47,7 @@ If you are interested in my research and want to make friends with me, feel free
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/verispace.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-"VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models
+VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models
 
 **Guiyu Zhao**, Longteng Guo, Junyou Zhu, Jun Fu, Yanghong Mei, Bin Cao, Jie Jiang, Xingjian He, Jing Liu<sup>&dagger;</sup>
 
@@ -62,7 +62,7 @@ If you are interested in my research and want to make friends with me, feel free
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/Cross-PCR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-"Cross-PCR: A Robust Cross-Source Point Cloud Registration Framework
+Cross-PCR: A Robust Cross-Source Point Cloud Registration Framework
 
 **Guiyu Zhao**, Zhentao Guo, Hongbin Ma<sup>&dagger;</sup>
 
